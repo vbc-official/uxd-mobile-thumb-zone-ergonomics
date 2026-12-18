@@ -1,0 +1,17 @@
+{
+  "name": "uxd-mobile-thumb-zone-ergonomics",
+  "displayName": "Touch Target Sizing, Safe Areas, and One-Handed Mobile Ergonomics (Kích thước vùng chạm, vùng an toàn và công thái học di động một tay)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-mobile-thumb-zone-ergonomics",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Touch Target Sizing, Safe Areas, and One-Handed Mobile Ergonomics | Kích thước vùng chạm, vùng an toàn và công thái học di động một tay - Thiết kế giao diện di động thoải mái",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-mobile-thumb-zone-ergonomics (Kích thước vùng chạm, vùng an toàn và công thái học di động một tay) to my current task",
+    "Validate inputs and checklist for uxd-mobile-thumb-zone-ergonomics"
+  ]
+}
